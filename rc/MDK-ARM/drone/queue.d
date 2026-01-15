@@ -1,0 +1,15 @@
+drone\queue.o: ..\Middle\FreeRTOS\queue.c
+drone\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+drone\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+drone\queue.o: ../Middle/FreeRTOS/include/FreeRTOS.h
+drone\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+drone\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+drone\queue.o: ../Middle/FreeRTOS/include/FreeRTOSConfig.h
+drone\queue.o: ../Middle/FreeRTOS/include/projdefs.h
+drone\queue.o: ../Middle/FreeRTOS/include/portable.h
+drone\queue.o: ../Middle/FreeRTOS/include/deprecated_definitions.h
+drone\queue.o: ../Middle/FreeRTOS/portable/RVDS/ARM_CM3/portmacro.h
+drone\queue.o: ../Middle/FreeRTOS/include/mpu_wrappers.h
+drone\queue.o: ../Middle/FreeRTOS/include/task.h
+drone\queue.o: ../Middle/FreeRTOS/include/list.h
+drone\queue.o: ../Middle/FreeRTOS/include/queue.h

@@ -1,0 +1,16 @@
+drone\tasks.o: ..\Middle\FreeRTOS\tasks.c
+drone\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+drone\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+drone\tasks.o: ../Middle/FreeRTOS/include/FreeRTOS.h
+drone\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+drone\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+drone\tasks.o: ../Middle/FreeRTOS/include/FreeRTOSConfig.h
+drone\tasks.o: ../Middle/FreeRTOS/include/projdefs.h
+drone\tasks.o: ../Middle/FreeRTOS/include/portable.h
+drone\tasks.o: ../Middle/FreeRTOS/include/deprecated_definitions.h
+drone\tasks.o: ../Middle/FreeRTOS/portable/RVDS/ARM_CM3/portmacro.h
+drone\tasks.o: ../Middle/FreeRTOS/include/mpu_wrappers.h
+drone\tasks.o: ../Middle/FreeRTOS/include/task.h
+drone\tasks.o: ../Middle/FreeRTOS/include/list.h
+drone\tasks.o: ../Middle/FreeRTOS/include/timers.h
+drone\tasks.o: ../Middle/FreeRTOS/include/stack_macros.h

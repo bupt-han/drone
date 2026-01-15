@@ -1,0 +1,14 @@
+drone\heap_4.o: ..\Middle\FreeRTOS\portable\MemMang\heap_4.c
+drone\heap_4.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+drone\heap_4.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+drone\heap_4.o: ../Middle/FreeRTOS/include/FreeRTOS.h
+drone\heap_4.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+drone\heap_4.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+drone\heap_4.o: ../Middle/FreeRTOS/include/FreeRTOSConfig.h
+drone\heap_4.o: ../Middle/FreeRTOS/include/projdefs.h
+drone\heap_4.o: ../Middle/FreeRTOS/include/portable.h
+drone\heap_4.o: ../Middle/FreeRTOS/include/deprecated_definitions.h
+drone\heap_4.o: ../Middle/FreeRTOS/portable/RVDS/ARM_CM3/portmacro.h
+drone\heap_4.o: ../Middle/FreeRTOS/include/mpu_wrappers.h
+drone\heap_4.o: ../Middle/FreeRTOS/include/task.h
+drone\heap_4.o: ../Middle/FreeRTOS/include/list.h

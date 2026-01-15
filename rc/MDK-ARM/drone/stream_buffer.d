@@ -1,0 +1,14 @@
+drone\stream_buffer.o: ..\Middle\FreeRTOS\stream_buffer.c
+drone\stream_buffer.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+drone\stream_buffer.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+drone\stream_buffer.o: ../Middle/FreeRTOS/include/FreeRTOS.h
+drone\stream_buffer.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+drone\stream_buffer.o: ../Middle/FreeRTOS/include/FreeRTOSConfig.h
+drone\stream_buffer.o: ../Middle/FreeRTOS/include/projdefs.h
+drone\stream_buffer.o: ../Middle/FreeRTOS/include/portable.h
+drone\stream_buffer.o: ../Middle/FreeRTOS/include/deprecated_definitions.h
+drone\stream_buffer.o: ../Middle/FreeRTOS/portable/RVDS/ARM_CM3/portmacro.h
+drone\stream_buffer.o: ../Middle/FreeRTOS/include/mpu_wrappers.h
+drone\stream_buffer.o: ../Middle/FreeRTOS/include/task.h
+drone\stream_buffer.o: ../Middle/FreeRTOS/include/list.h
+drone\stream_buffer.o: ../Middle/FreeRTOS/include/stream_buffer.h

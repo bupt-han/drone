@@ -1,0 +1,36 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"task.h": "c",
+			"drone_tasks.h": "c",
+			"freertos.h": "c",
+			"int_led.h": "c",
+			"main.h": "c",
+			"int_motor.h": "c",
+			"tim.h": "c",
+			"int_si24r1.h": "c",
+			"app_data.h": "c",
+			"common_types.h": "c",
+			"int_mpu6050.h": "c",
+			"stdint.h": "c",
+			"stdio.h": "c",
+			"math.h": "c",
+			"stdlib.h": "c",
+			"common_filter.h": "c",
+			"app_motor.h": "c",
+			"common_imu.h": "c",
+			"common_pid.h": "c",
+			"string.h": "c",
+			"random": "c",
+			"limits": "c"
+		}
+	}
+}

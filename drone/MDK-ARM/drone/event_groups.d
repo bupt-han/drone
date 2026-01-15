@@ -1,0 +1,15 @@
+drone\event_groups.o: ..\Middle\FreeRTOS\event_groups.c
+drone\event_groups.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+drone\event_groups.o: ../Middle/FreeRTOS/include/FreeRTOS.h
+drone\event_groups.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+drone\event_groups.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+drone\event_groups.o: ../Middle/FreeRTOS/include/FreeRTOSConfig.h
+drone\event_groups.o: ../Middle/FreeRTOS/include/projdefs.h
+drone\event_groups.o: ../Middle/FreeRTOS/include/portable.h
+drone\event_groups.o: ../Middle/FreeRTOS/include/deprecated_definitions.h
+drone\event_groups.o: ../Middle/FreeRTOS/portable/RVDS/ARM_CM3/portmacro.h
+drone\event_groups.o: ../Middle/FreeRTOS/include/mpu_wrappers.h
+drone\event_groups.o: ../Middle/FreeRTOS/include/task.h
+drone\event_groups.o: ../Middle/FreeRTOS/include/list.h
+drone\event_groups.o: ../Middle/FreeRTOS/include/timers.h
+drone\event_groups.o: ../Middle/FreeRTOS/include/event_groups.h

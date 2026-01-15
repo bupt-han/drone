@@ -1,0 +1,31 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"task.h": "c",
+			"drone_tasks.h": "c",
+			"rc_tasks.h": "c",
+			"main.h": "c",
+			"stdio.h": "c",
+			"usart.h": "c",
+			"int_key.h": "c",
+			"cstdint": "c",
+			"freertos.h": "c",
+			"int_joystick.h": "c",
+			"adc.h": "c",
+			"app_data.h": "c",
+			"stdint.h": "c",
+			"common_types.h": "c",
+			"random": "c",
+			"limits": "c",
+			"int_si24r1.h": "c"
+		}
+	}
+}
